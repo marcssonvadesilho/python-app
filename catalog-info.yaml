@@ -6,6 +6,9 @@ metadata:
   annotations:
     github.com/project-slug: marcssonvadesilho/python-app
     backstage.io/techdocs-ref: dir:.
+  links:
+    - url: https://localhost:8080/applications/argocd/python-app
+      title: Abrir no Argo CD
 spec:
   type: service
   owner: development
