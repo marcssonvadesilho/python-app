@@ -2,7 +2,7 @@ replicaCount: 1
 image:
   repository: marcsson/python-app
   pullPolicy: IfNotPresent
-  tag: 1b41f7
+  tag: fe736d
 imagePullSecrets: []
 nameOverride: ""
 fullnameOverride: ""
