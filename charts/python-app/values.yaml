@@ -1,6 +1,6 @@
 replicaCount: 1
 image:
-  repository: eweka/python-app
+  repository: marcsson/python-app
   pullPolicy: IfNotPresent
   tag: 1b41f7
 imagePullSecrets: []
@@ -19,7 +19,7 @@ service:
   type: ClusterIP
   port: 5002
 ingress:
-  enabled: true
+  enabled: false
   className: "nginx"
   annotations: {}
   hosts:
